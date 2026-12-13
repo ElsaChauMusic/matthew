@@ -1184,6 +1184,29 @@
 				},
 			]
 		},
+		{
+			"artist": "XVIII cent. Anonymous",
+			"title": "Jezus Malusienki/Tiny Baby Jesus",
+			"song_url": "audio/Jezus Malusienki new modulation, Nov 27 2026 - Trimmed.mp3",
+			"type": "CHRISTMAS",
+			"files": [
+				{
+					"name": "Jezus Malusienki - Piano Vocal Score",
+					"type": "VISIBLE",
+					"id": "1_17RwrZkO9kM2tW5ek4EHNwV_j2MbWBL"
+				},
+				//{
+					//"name": "Hej, w dzień Narodzenia Full Orchestral Score",
+					//"type": "VISIBLE",
+					//"id": "1ddu2dhI7DRFZZSnZDS6GS4qKE9SvoxDD"
+				//},
+				//{
+					//"name": "Hej, w dzień Narodzenia Orchestral Parts",
+					//"type": "PROTECTED",
+					//"url": ""
+				//},
+			]
+		},
 	  ]
 
 	  function getActiveTabSongs() {
